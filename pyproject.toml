@@ -12,7 +12,10 @@ dependencies = [
     "isort>=9.0.2",
     "langchain>=1.7.1",
     "langchain-openai>=1.8.11",
+    "langchain-tavily>=0.2.18",
+    "langsmith>=0.18.2",
     "python-dotenv>=1.2.4",
+    "tavily>=1.1.0",
 ]
 
 [project.scripts]
